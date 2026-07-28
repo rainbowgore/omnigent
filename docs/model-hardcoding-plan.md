@@ -168,3 +168,9 @@ excluding specialty modalities. Stable family preferences choose broadly
 accessible Anthropic and OpenRouter tiers without naming a release. When the
 catalog is unavailable, onboarding accepts an explicit value instead of
 prefilling a source-controlled model pin.
+
+## Kimi Example Default
+
+The Kimi launcher example declares only the harness. With no explicit
+`--model` or session override, Omnigent omits `HARNESS_KIMI_MODEL` and lets the
+Kimi CLI use the default from its own provider configuration.
